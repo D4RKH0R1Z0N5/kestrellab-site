@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kestrel Labs</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/favicon.svg" alt="Kestrel Labs" />
+        <span>Kestrel Labs</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/#apps">Apps</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="doc-card">
+      <h1>Privacy Policy</h1>
+      <p>Effective Date: December 2026 · Kestrel Labs</p>
+      <h2>1. Data Minimization</h2>
+      <p>
+        Kestrel Labs Shopify applications access only the minimum Shopify Admin API scopes required
+        to provide merchant-requested workflows. We do not sell, rent, or share merchant or customer
+        data with third-party data brokers or advertisers.
+      </p>
+      <h2>2. Operational Metadata &amp; Live Processing</h2>
+      <p>
+        Our apps store operational configuration (settings, guardrails, purchase orders, anonymized
+        order/edit audit logs, and OAuth session tokens) in encrypted PostgreSQL databases. When
+        customer-facing details are required (for example, live shipping address verification inside
+        OrderGuard's customer portal), details are verified live via Shopify's API without persisting
+        customer PII in our database.
+      </p>
+      <h2>3. GDPR / CPRA Compliance &amp; Data Deletion</h2>
+      <p>
+        All Kestrel Labs apps implement Shopify's mandatory <code>customers/data_request</code>,
+        <code>customers/redact</code>, and <code>shop/redact</code> webhooks. Upon app uninstall and
+        shop redaction, all shop-owned records are permanently purged.
+      </p>
+      <h2>4. Contact</h2>
+      <p>
+        For privacy inquiries or deletion requests, email
+        <a href="mailto:zmorse618@gmail.com" style="color:#6ee7b7;text-decoration:underline;">zmorse618@gmail.com</a>.
+      </p>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Kestrel Labs.</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/support">Support</a>
+        <a href="/terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

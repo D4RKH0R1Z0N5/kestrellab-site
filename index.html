@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kestrel Labs — Operations Software for Shopify Merchants</title>
+  <meta name="description" content="Kestrel Labs builds fast, focused Shopify operations apps: OrderGuard self-serve order editing, RestockGuard inventory forecasting & POs, and LandedGuard landed-cost margin tracking." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/favicon.svg" alt="Kestrel Labs" />
+        <span>Kestrel Labs</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#apps">Apps</a>
+        <a href="#principles">Architecture</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">Shopify Operations Suite</span>
+      <h1>Focused operations software for Shopify merchants.</h1>
+      <p>
+        Kestrel Labs builds native Shopify Admin apps that automate post-purchase order edits,
+        inventory replenishment, supplier purchase orders, and landed-cost accounting — with zero
+        storefront script bloat.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#apps">Explore the Suite</a>
+        <a class="btn btn-secondary" href="/support">Contact Support</a>
+      </div>
+    </section>
+
+    <section id="apps">
+      <div class="section-head">
+        <h2>The Kestrel Labs Suite</h2>
+        <p>Built on native Shopify GraphQL APIs, Polaris UI, and Shopify Managed Pricing.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="tag">Post-Purchase</span>
+            </div>
+            <h3>OrderGuard: Self-Serve Edits</h3>
+            <p>
+              Let shoppers fix shipping addresses, swap variants, add upsell items, or cancel
+              unfulfilled orders before fulfillment begins — backed by automatic 3PL holds.
+            </p>
+            <ul class="feature-list">
+              <li>Native Thank-You &amp; Order Status page block</li>
+              <li>Automatic 3PL fulfillment holds during edit windows</li>
+              <li>Post-purchase add-item upsells via Shopify invoices</li>
+              <li>Country locks, equal-value swaps &amp; store credit refunds</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://orderguard.kestrellab.app">Open OrderGuard</a>
+            <a class="btn btn-secondary" href="https://orderguard.kestrellab.app/support">Docs &amp; Support</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="tag">Inventory &amp; POs</span>
+            </div>
+            <h3>RestockGuard: Reorder &amp; POs</h3>
+            <p>
+              Velocity-driven reorder forecasting, revenue-at-risk &amp; dead-stock capital
+              tracking, multi-supplier PO drafting, and direct Shopify receiving with 1-click rollback.
+            </p>
+            <ul class="feature-list">
+              <li>30/60/90d velocity, ABC grading &amp; revenue at risk</li>
+              <li>1-click multi-supplier auto-POs with MOQ &amp; case packs</li>
+              <li>Printable PDF PO &amp; Supplier Confirmation Portal</li>
+              <li>Barcode scan-to-receive &amp; 1-click inventory rollback</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://restockguard.kestrellab.app">Open RestockGuard</a>
+            <a class="btn btn-secondary" href="https://restockguard.kestrellab.app/support">Docs &amp; Support</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="tag">Unit Economics</span>
+            </div>
+            <h3>LandedGuard: Cost &amp; Margin</h3>
+            <p>
+              Allocate ocean freight, air shipping, customs duties, tariffs, and brokerage fees
+              across purchase orders and sync accurate landed COGS into Shopify unit costs.
+            </p>
+            <ul class="feature-list">
+              <li>Freight, duty &amp; tariff allocation by value or quantity</li>
+              <li>Direct Shopify inventory item unit cost sync</li>
+              <li>True gross margin visibility per SKU</li>
+              <li>1-click cost rollback &amp; CSV audit exports</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://landedguard.vercel.app">Open LandedGuard</a>
+            <a class="btn btn-secondary" href="/support">Contact Team</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="principles">
+      <div class="section-head">
+        <h2>How We Build</h2>
+        <p>Every app in our catalog shares the same reliability, speed, and privacy foundation.</p>
+      </div>
+      <div class="grid-2">
+        <div class="principle">
+          <h3>Zero Storefront Script Bloat</h3>
+          <p>
+            Our apps never inject heavy JavaScript bundles into your storefront theme. Buyer
+            touchpoints use native Shopify UI extensions and fast isolated portals.
+          </p>
+        </div>
+        <div class="principle">
+          <h3>Strict Data Minimization</h3>
+          <p>
+            We store only operational metadata required to run your workflows, never sell merchant
+            or shopper data, and support full Shopify GDPR/CPRA compliance webhooks.
+          </p>
+        </div>
+        <div class="principle">
+          <h3>Idempotent Shopify Mutations</h3>
+          <p>
+            Inventory adjustments, order edits, and fulfillment holds use Shopify's official
+            GraphQL APIs with audit trails and safe reversal paths.
+          </p>
+        </div>
+        <div class="principle">
+          <h3>Transparent Shopify Managed Pricing</h3>
+          <p>
+            Every plan is billed natively through your Shopify invoice with instant upgrades,
+            downgrades, and free tiers so you can test before scaling.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Kestrel Labs. Independent Shopify App Developer.</span>
+      <div class="footer-links">
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
